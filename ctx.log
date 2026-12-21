@@ -1,0 +1,74 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.nightowl:devtrack >------------------------
+[INFO] Building devtrack 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.14:prepare-agent (prepare-agent) @ devtrack ---
+[INFO] argLine set to -javaagent:C:\\Users\\Acer\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.14\\org.jacoco.agent-0.8.14-runtime.jar=destfile=C:\\Users\\Acer\\OneDrive\\Desktop\\nightowl-springboot-target\\devtrack\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ devtrack ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ devtrack ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 26 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ devtrack ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ devtrack ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 12 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ devtrack ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.nightowl.devtrack.DevtrackApplicationTests
+00:30:20.085 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.nightowl.devtrack.DevtrackApplicationTests]: DevtrackApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:30:20.822 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.nightowl.devtrack.DevtrackApplication for test class com.nightowl.devtrack.DevtrackApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-22T00:30:24.606+05:30  INFO 18764 --- [devtrack] [           main] c.n.devtrack.DevtrackApplicationTests    : Starting DevtrackApplicationTests using Java 17.0.12 with PID 18764 (started by Acer in C:\Users\Acer\OneDrive\Desktop\nightowl-springboot-target\devtrack)
+2026-12-22T00:30:24.613+05:30  INFO 18764 --- [devtrack] [           main] c.n.devtrack.DevtrackApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-12-22T00:30:30.457+05:30  INFO 18764 --- [devtrack] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-22T00:30:30.854+05:30  INFO 18764 --- [devtrack] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 323 ms. Found 2 JPA repository interfaces.
+2026-12-22T00:30:34.165+05:30  INFO 18764 --- [devtrack] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-22T00:30:34.661+05:30  INFO 18764 --- [devtrack] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.18.Final
+2026-12-22T00:30:37.719+05:30  INFO 18764 --- [devtrack] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-22T00:30:37.940+05:30  INFO 18764 --- [devtrack] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-22T00:30:39.272+05:30  INFO 18764 --- [devtrack] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:devtrack user=SA
+2026-12-22T00:30:39.280+05:30  INFO 18764 --- [devtrack] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-22T00:30:39.976+05:30  INFO 18764 --- [devtrack] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:devtrack]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: DEVTRACK/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-22T00:30:45.864+05:30  INFO 18764 --- [devtrack] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-22T00:30:46.154+05:30  INFO 18764 --- [devtrack] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-22T00:30:46.571+05:30  INFO 18764 --- [devtrack] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-22T00:30:51.787+05:30  INFO 18764 --- [devtrack] [           main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:devtrack'
+2026-12-22T00:30:52.328+05:30  INFO 18764 --- [devtrack] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-22T00:30:52.557+05:30  INFO 18764 --- [devtrack] [           main] c.n.devtrack.DevtrackApplicationTests    : Started DevtrackApplicationTests in 30.26 seconds (process running for 39.294)
+2026-12-22T00:30:52.731+05:30  WARN 18764 --- [devtrack] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-22T00:30:52.732+05:30  WARN 18764 --- [devtrack] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
