@@ -1,5 +1,13 @@
 HELP.md
 target/
+*.log
+
+### H2 / local data ###
+*.mv.db
+*.trace.db
+
+### SonarQube ###
+.scannerwork/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
